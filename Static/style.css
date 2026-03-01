@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0f172a;
+    color: white;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b;
+    padding: 20px;
+    border-bottom: 2px solid #06b6d4;
+}
+
+.status-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.online {
+    background-color: #22c55e;
+    box-shadow: 0 0 10px #22c55e;
+}
+
+/* DASHBOARD GRID */
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD STYLE */
+.card {
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+}
+
+.large-card {
+    text-align: center;
+}
+
+.big-value {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #06b6d4;
+}
+
+.motor-card button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #06b6d4;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.motor-card button:hover {
+    background-color: #0891b2;
+}
+
+/* STATUS COLORS */
+.off {
+    color: #ef4444;
+    font-weight: bold;
+}
+
+.on {
+    color: #22c55e;
+    font-weight: bold;
+}
+
+/* FULL WIDTH CARDS */
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* ALARM PANEL */
+.alarm-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.alarm-card li {
+    color: #f87171;
+    padding: 5px 0;
+    border-bottom: 1px solid #334155;
+}
+
+#liveChart {
+    height: 300px !important;
+}

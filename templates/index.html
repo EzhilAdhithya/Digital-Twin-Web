@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Industrial Motor Monitoring System</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script>
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>⚡ Industrial Motor Monitoring System</h1>
+        <div class="status-bar">
+            <span class="indicator online"></span>
+            System Online
+        </div>
+    </div>
+
+    <div class="dashboard">
+
+        <!-- Voltage Overview -->
+        <div class="card large-card">
+            <h2>Voltage</h2>
+            <p class="big-value" id="voltage">0 V</p>
+        </div>
+
+        <!-- Motor Panels -->
+        <div class="card motor-card">
+            <h3>Motor 1</h3>
+            <p>Current: <span id="m1">0</span> A</p>
+            <p>Status: <span id="status0" class="off">OFF</span></p>
+            <button onclick="toggle(0)">Toggle</button>
+        </div>
+
+        <div class="card motor-card">
+            <h3>Motor 2</h3>
+            <p>Current: <span id="m2">0</span> A</p>
+            <p>Status: <span id="status1" class="off">OFF</span></p>
+            <button onclick="toggle(1)">Toggle</button>
+        </div>
+
+        <div class="card motor-card">
+            <h3>Motor 3</h3>
+            <p>Current: <span id="m3">0</span> A</p>
+            <p>Status: <span id="status2" class="off">OFF</span></p>
+            <button onclick="toggle(2)">Toggle</button>
+        </div>
+
+        <!-- Graph -->
+        <div class="card full-width">
+            <h2>Live System Trend</h2>
+            <canvas id="liveChart"></canvas>
+        </div>
+
+        <!-- Alarm Panel -->
+        <div class="card full-width alarm-card">
+            <h2>Alarm Panel</h2>
+            <ul id="alarmList"></ul>
+        </div>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
